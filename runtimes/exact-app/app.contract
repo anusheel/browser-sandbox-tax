@@ -1,0 +1,25 @@
+routes nav:
+  home "/" render=build
+
+style QuadBox:
+  position="relative"
+  width="50%"
+  height="50%"
+  overflow="hidden"
+  background-color="#0d0e11"
+  border="0.5px solid #26282e"
+  box-sizing="border-box"
+
+component App:
+  state tierLabel = "Standard"
+
+  view:
+    main width="100%" height="100vh" margin=0 padding=0 background-color="#0d0e11" color="#e4e4e7" display="flex" flex-wrap="wrap" overflow="hidden" box-sizing="border-box" id="exact-root":
+      view style=[QuadBox] id="quad-life":
+        view id="exact-life-grid" width="100%" height="100%"
+      view style=[QuadBox] id="quad-sheet":
+        view id="exact-sheet-rows" width="100%" height="100%" display="flex" flex-direction="column"
+      view style=[QuadBox] id="quad-video":
+        view id="exact-video-host" width="100%" height="100%"
+      view style=[QuadBox] id="quad-scope":
+        view id="exact-scope-host" width="100%" height="100%"

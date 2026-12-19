@@ -1,0 +1,50 @@
+{
+  "hardware": {
+    "cpu": "Apple M5 Pro (ARM64 NEON + GCD)",
+    "gpu": "Apple M5 Pro (Metal Unified Memory)"
+  },
+  "tiers": [
+    {
+      "id": "standard",
+      "label": "Standard",
+      "tier": 0,
+      "lifeSize": 64,
+      "lifeCells": 4096,
+      "sheetRows": 50000,
+      "videoSize": 128,
+      "scopePoints": 10000,
+      "gen10LifeChecksum": "0x1C012ED9",
+      "gen10LifeAlive": 864,
+      "avx512": { "kernelMs": 0.391, "totalMs": 0.520, "lifeMs": 0.042, "sheetMs": 0.148, "videoMs": 0.151, "scopeMs": 0.050 },
+      "cuda": { "kernelMs": 0.067, "totalMs": 0.142, "lifeMs": 0.017, "sheetMs": 0.016, "videoMs": 0.022, "scopeMs": 0.012 }
+    },
+    {
+      "id": "heavy",
+      "label": "Heavy",
+      "tier": 1,
+      "lifeSize": 256,
+      "lifeCells": 65536,
+      "sheetRows": 250000,
+      "videoSize": 256,
+      "scopePoints": 50000,
+      "gen10LifeChecksum": "0xDB6E7EA5",
+      "gen10LifeAlive": 14349,
+      "avx512": { "kernelMs": 1.200, "totalMs": 1.480, "lifeMs": 0.140, "sheetMs": 0.480, "videoMs": 0.450, "scopeMs": 0.130 },
+      "cuda": { "kernelMs": 0.094, "totalMs": 0.185, "lifeMs": 0.024, "sheetMs": 0.024, "videoMs": 0.031, "scopeMs": 0.015 }
+    },
+    {
+      "id": "stress1m",
+      "label": "1M Stress",
+      "tier": 2,
+      "lifeSize": 1024,
+      "lifeCells": 1048576,
+      "sheetRows": 1000000,
+      "videoSize": 512,
+      "scopePoints": 100000,
+      "gen10LifeChecksum": "0xE56EFD49",
+      "gen10LifeAlive": 226110,
+      "avx512": { "kernelMs": 2.419, "totalMs": 2.950, "lifeMs": 0.320, "sheetMs": 0.990, "videoMs": 0.890, "scopeMs": 0.219 },
+      "cuda": { "kernelMs": 0.545, "totalMs": 0.780, "lifeMs": 0.155, "sheetMs": 0.165, "videoMs": 0.175, "scopeMs": 0.050 }
+    }
+  ]
+}

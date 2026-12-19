@@ -1,0 +1,32 @@
+{
+  "name": "browser-sandbox-tax",
+  "version": "1.0.0",
+  "private": false,
+  "license": "MIT",
+  "description": "4-Way Speed Showdown: Next.js 15 vs Expo Exact vs Rust Wasm SIMD128 vs Native C++ .so (dlopen + AVX-512 / CUDA H100) running a live 4-app composite webpage.",
+  "scripts": {
+    "dev": "next dev -p 3049",
+    "build": "next build",
+    "start": "next start -p 3049",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "lucide-react": "^0.511.0",
+    "next": "^15.3.3",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.4",
+    "@types/node": "^22.15.3",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "eslint": "^9.26.0",
+    "eslint-config-next": "^15.3.3",
+    "tailwindcss": "^4.1.4",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.3"
+  }
+}

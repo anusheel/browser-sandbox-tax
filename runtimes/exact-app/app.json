@@ -1,0 +1,14 @@
+{
+  "name": "Expo Exact 4-App Composite",
+  "short_name": "Exact Composite",
+  "lang": "en",
+  "id": "com.sandboxtax.exact-composite",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#0d0e11",
+  "background_color": "#0d0e11",
+  "app": {
+    "id": "com.sandboxtax.exact-composite",
+    "name": "Exact Composite"
+  }
+}

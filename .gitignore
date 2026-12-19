@@ -1,0 +1,17 @@
+node_modules/
+.next/
+out/
+*.log
+.DS_Store
+native/*.so
+native/test_dlopen
+native/bench_all
+native/dlopen_bridge
+runtimes/wasm-crate/target/
+/native-baseline.json
+tsconfig.tsbuildinfo
+videos/
+video-checks/
+.vercel
+.vercel/
+.env*
